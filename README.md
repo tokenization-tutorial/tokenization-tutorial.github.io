@@ -9,6 +9,32 @@ The EMNLP tutorial website is published by GitHub Pages from `main`, using the
 - [Compare examples](https://tokenization-tutorial.github.io/playground/#compare)
 - [BPE and Unigram notebook](https://tokenization-tutorial.github.io/bpe-unigram/)
 
+## Citing the tutorial
+
+The citation lives in the "Citation" section of `docs/tutorial/index.html` (with a
+copy-to-clipboard button) and is linked from the site homepage:
+
+```bibtex
+@inproceedings{hofmann-etal-2026-tokenization,
+    title = "Tokenization in Large Language Models",
+    author = "Hofmann, Valentin  and
+      Kallini, Julie  and
+      Kumar, Sachin  and
+      Libovick{\'y}, Jind{\v{r}}ich  and
+      Limisiewicz, Tomasz  and
+      Salesky, Elizabeth",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Tutorial Abstracts",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-tutorials.3/",
+    doi = "10.18653/2026.emnlp-tutorials.3",
+    pages = "4--5",
+    ISBN = "979-8-89176-463-7",
+}
+```
+
 ## Editing the site
 
 The site homepage is `docs/index.html`, the tutorial page is
