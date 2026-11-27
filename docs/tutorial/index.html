@@ -33,6 +33,7 @@
       </div>
       <nav class="tutorial-resources" aria-label="Interactive tutorial">
         <a class="btn btn-outline-dark" href="../playground/">Open the playground</a>
+        <a href="#recording">Watch the recording &darr;</a>
         <a href="../playground/#compare">Compare examples side by side &rarr;</a>
         <a href="../renderer/">Visual patch renderer &rarr;</a>
         <a href="../bpe-unigram/">BPE and Unigram notebook &rarr;</a>
@@ -90,6 +91,14 @@
             </p>
         </div>
     </div>
+    <section id="recording" class="tutorial-recording mb-5" aria-labelledby="recording-heading">
+        <h4 id="recording-heading" class="text-center mb-4">Tutorial Recording</h4>
+        <iframe src="https://www.youtube-nocookie.com/embed/N7y4Uygr7YQ"
+                title="Tokenization for Large Language Models"
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <p class="text-center mt-2"><a href="https://www.youtube.com/watch?v=N7y4Uygr7YQ">Watch on YouTube</a></p>
+    </section>
     <section class="tutorial-slides mb-5" aria-labelledby="slides-heading">
         <h4 id="slides-heading" class="text-center mb-4">Tutorial Slides</h4>
         <div class="slide-viewer">
@@ -163,9 +172,18 @@
         text-align: justify;
     }
 
+    .tutorial-recording,
     .tutorial-slides {
         max-width: 1000px;
         margin-inline: auto;
+    }
+
+    .tutorial-recording iframe {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border: 0;
+        border-radius: 8px;
     }
 
     .slide-viewer {
